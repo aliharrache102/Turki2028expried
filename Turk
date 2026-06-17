@@ -1,0 +1,141 @@
+#EXTM3U
+#EXTINF:-1 group-title="LIVE | All",∞∞∞ TURK ULUSAL ∞∞∞
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149296&extension=ts
+#EXTINF:-1 group-title="LIVE | All",SPECTRE INFO
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=214177&extension=ts
+#EXTINF:-1 group-title="LIVE | All",MOZAIK EKRAN ULUSAL
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=727188&extension=ts
+#EXTINF:-1 group-title="LIVE | All",tabii TV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=536978&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 4K
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149299&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 4K UHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376472&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 1 HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149300&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 1 FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149301&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 1 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376473&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 2 HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149330&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 2 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376474&extension=ts
+#EXTINF:-1 group-title="LIVE | All",ATV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149302&extension=ts
+#EXTINF:-1 group-title="LIVE | All",ATV FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149303&extension=ts
+#EXTINF:-1 group-title="LIVE | All",ATV FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376475&extension=ts
+#EXTINF:-1 group-title="LIVE | All",ATV EURO
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149304&extension=ts
+#EXTINF:-1 group-title="LIVE | All",KANAL D HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149305&extension=ts
+#EXTINF:-1 group-title="LIVE | All",KANAL D FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149306&extension=ts
+#EXTINF:-1 group-title="LIVE | All",KANAL D FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376476&extension=ts
+#EXTINF:-1 group-title="LIVE | All",EURO D
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149307&extension=ts
+#EXTINF:-1 group-title="LIVE | All",SHOW TV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149308&extension=ts
+#EXTINF:-1 group-title="LIVE | All",SHOW TV FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149309&extension=ts
+#EXTINF:-1 group-title="LIVE | All",SHOW TV FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376477&extension=ts
+#EXTINF:-1 group-title="LIVE | All",SHOW TURK
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149310&extension=ts
+#EXTINF:-1 group-title="LIVE | All",SHOW MAX
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149311&extension=ts
+#EXTINF:-1 group-title="LIVE | All",SHOW MAX FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376486&extension=ts
+#EXTINF:-1 group-title="LIVE | All",STAR TV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149312&extension=ts
+#EXTINF:-1 group-title="LIVE | All",STAR TV FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149313&extension=ts
+#EXTINF:-1 group-title="LIVE | All",STAR TV FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376478&extension=ts
+#EXTINF:-1 group-title="LIVE | All",EURO STAR
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149314&extension=ts
+#EXTINF:-1 group-title="LIVE | All",NOW TV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149315&extension=ts
+#EXTINF:-1 group-title="LIVE | All",NOW TV FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149316&extension=ts
+#EXTINF:-1 group-title="LIVE | All",NOW TV FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376479&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 8 SD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=352120&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 8 HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149317&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 8 FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149318&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 8 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376480&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 8.5 HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149319&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 8.5 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376481&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 8 INT
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149320&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TEVE2 HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149321&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TEVE2 FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149322&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TEVE2 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376487&extension=ts
+#EXTINF:-1 group-title="LIVE | All",A2 HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149323&extension=ts
+#EXTINF:-1 group-title="LIVE | All",A2 FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149324&extension=ts
+#EXTINF:-1 group-title="LIVE | All",A2 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376490&extension=ts
+#EXTINF:-1 group-title="LIVE | All",BEYAZ TV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149325&extension=ts
+#EXTINF:-1 group-title="LIVE | All",BEYAZ TV FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149326&extension=ts
+#EXTINF:-1 group-title="LIVE | All",BEYAZ TV FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376485&extension=ts
+#EXTINF:-1 group-title="LIVE | All",KANAL 7 HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149327&extension=ts
+#EXTINF:-1 group-title="LIVE | All",KANAL 7 FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149328&extension=ts
+#EXTINF:-1 group-title="LIVE | All",KANAL 7 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376483&extension=ts
+#EXTINF:-1 group-title="LIVE | All",KANAL 7 EU
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149329&extension=ts
+#EXTINF:-1 group-title="LIVE | All",KANAL 7 AVRUPA FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376482&extension=ts
+#EXTINF:-1 group-title="LIVE | All",FLASH TV
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=278320&extension=ts
+#EXTINF:-1 group-title="LIVE | All",FLASH TV FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376484&extension=ts
+#EXTINF:-1 group-title="LIVE | All",HALK TV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=361012&extension=ts
+#EXTINF:-1 group-title="LIVE | All",HALK TV FHD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=389023&extension=ts
+#EXTINF:-1 group-title="LIVE | All",ONS TV
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=559553&extension=ts
+#EXTINF:-1 group-title="LIVE | All",360 TV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149331&extension=ts
+#EXTINF:-1 group-title="LIVE | All",360 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376489&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 4 HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149333&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV 4 FHD RAW
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=376528&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT AVAZ
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=226091&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT GENC HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=743493&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT KURDI
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=484597&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TV NET HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149338&extension=ts
+#EXTINF:-1 group-title="LIVE | All",SZC TV HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149339&extension=ts
+#EXTINF:-1 group-title="LIVE | All",UCAN KUS HD
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149340&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 1 4K
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=704198&extension=ts
+#EXTINF:-1 group-title="LIVE | All",TRT 1 HEVC
+http://dreamstarzz.com:8080/play/live.php?mac=00:1A:79:44:57:E9&stream=149272&extension=ts
